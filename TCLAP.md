@@ -6,7 +6,8 @@ TCLAP is now a mature, stable, and feature rich package. Please don't let any ap
 
 This project is hosted on [Sourceforge](http://tclap.sourceforge.net/)
 
-## Quick Links
+# Quick Links
 
 * [Read the Manual](http://tclap.sourceforge.net/manual.html)
 * [Read the API documentation](http://tclap.sourceforge.net/html/index.html)
+* [Download a source tarball](https://sourceforge.net/projects/tclap/files)
